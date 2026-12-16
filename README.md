@@ -5,7 +5,7 @@ Semi-automatic generation of concept maps for lessons.
 ## Collaborators
 
 -   [Hannah Fan](https://github.com/Hannah-Fan0)
--   [Danni Luo](https://github.com/DanniLuo1)
+-   [Danni Luo](https://github.com/DanniLuo1): third-year data science specialist
 -   [Greg Wilson](https://github.com/gvwilson)
 -   [John Zhang](https://github.com/ycz425)
 
